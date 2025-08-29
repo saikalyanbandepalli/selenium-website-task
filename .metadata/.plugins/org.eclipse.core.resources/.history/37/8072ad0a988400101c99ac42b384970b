@@ -1,0 +1,67 @@
+package selenium;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.time.Duration;
+import java.util.Properties;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+import org.testng.annotations.Test;
+
+public class test {
+
+		@Test
+		public class AutomationWebPage {
+		  public void login() throws InterruptedException, IOException {
+
+		        WebDriver driver = new ChromeDriver();
+		        Thread.sleep(1000);
+		        driver.get("https://vinothqaacademy.com/demo-site/");
+		        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
+		        Properties props = new Properties();
+		        FileInputStream fis = new FileInputStream("C:\\Users\\sai.kalyan\\Desktop\\Testingwebsite\\selenium\\name.properties");
+		        props.load(fis);
+		       
+		        WebElement first = driver.findElement(By.name("vfb-5"));
+		        first.sendKeys(props.getProperty("firstname"));
+		        WebElement last = driver.findElement(By.name("vfb-7"));
+		        last.sendKeys(props.getProperty("lastname"));
+		        
+		     
+		       
+		        WebElement nameElement = driver.findElement(By.name(props.getProperty("nameElement")));
+		        driver.findElement(By.id("vfb-20-0")).click();
+		        WebElement comboBox = driver.findElement(By.xpath("//span[@role='combobox']"));
+		        WebElement searchInput = driver.findElement(By.xpath("//input[@type='search']"));
+		        WebElement option = driver.findElement(By.xpath("//li[@role='option']"));
+		        WebElement address1 = driver.findElement(By.id("vfb-13-address"));
+		        WebElement address2 = driver.findElement(By.name("vfb-13[address-2]"));
+		        WebElement zip = driver.findElement(By.id("vfb-13-zip"));
+		        WebElement email = driver.findElement(By.name("vfb-14"));
+		        WebElement phone = driver.findElement(By.name("vfb-19"));
+		        WebElement comments = driver.findElement(By.name("vfb-23"));
+		        WebElement verification = driver.findElement(By.name("vfb-3"));
+		        WebElement submitButton = driver.findElement(By.xpath(props.getProperty("submitButtonXpath")));
+		        nameElement.click();
+		      
+		        comboBox.click();
+		        searchInput.sendKeys(props.getProperty("country"));
+		        option.click();
+		        address1.sendKeys(props.getProperty("address1"));
+		        address2.sendKeys(props.getProperty("address2"));
+
+		       
+				
+				
+
+			
+		  }
+		  
+		}
+
+	}
+
+

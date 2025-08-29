@@ -1,0 +1,57 @@
+package selenium;
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+import org.testng.annotations.Test;
+
+public class test {
+
+		@Test
+		public class AutomationWebPage {
+		  public void login() throws InterruptedException {
+
+		        WebDriver driver = new ChromeDriver();
+		        Thread.sleep(1000);
+		        driver.get("https://vinothqaacademy.com/demo-site/");
+		        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
+
+		       
+		        elementById.click();
+		        WebElement comboBox = driver.findElement(By.xpath("//span[@role='combobox']"));
+		        comboBox.click();
+		        WebElement searchInput = driver.findElement(By.xpath("//input[@type='search']"));
+		        searchInput.sendKeys(props.getProperty("country"));
+		        WebElement option = driver.findElement(By.xpath("//li[@role='option']"));
+		        option.click();
+		        WebElement address1 = driver.findElement(By.id("vfb-13-address"));
+		        address1.sendKeys(props.getProperty("address1"));
+		        WebElement address2 = driver.findElement(By.name("vfb-13[address-2]"));
+		        address2.sendKeys(props.getProperty("address2"));
+		        WebElement zip = driver.findElement(By.id("vfb-13-zip"));
+		        zip.sendKeys(props.getProperty("zip"));
+		        WebElement email = driver.findElement(By.name("vfb-14"));
+		        email.sendKeys(props.getProperty("email"));
+		        WebElement phoneNumber = driver.findElement(By.name("vfb-19"));
+		        phoneNumber.sendKeys(props.getProperty("phone"));
+		        WebElement message = driver.findElement(By.name("vfb-23"));
+		        message.sendKeys(props.getProperty("comments"));
+		        WebElement verification = driver.findElement(By.name("vfb-3"));
+		        verification.sendKeys(props.getProperty("verification"));
+		        Thread.sleep(4000);
+		        WebElement submitButton = driver.findElement(By.xpath("//*[@id='vfb-4']"));
+		        submitButton.click();
+		        fis.close();
+				
+
+			
+		  }
+		  
+		}
+
+	}
+
+

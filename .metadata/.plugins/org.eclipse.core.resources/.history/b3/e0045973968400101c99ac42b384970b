@@ -1,0 +1,11 @@
+nameElement=vfb-31
+radioButton=vfb-20-0
+country=Egypt
+address1=changepond
+address2=sipcot
+zip=Tamil Nadu
+email=john.doe@email.com
+phone=9876543210
+comments=Interested in Selenium training.
+verification=33
+submitButtonXpath=//*[@id='vfb-4']

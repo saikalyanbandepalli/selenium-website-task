@@ -1,0 +1,88 @@
+package selenium;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+import org.testng.annotations.Test;
+
+public class test {
+
+		public class AutomationWebPage {
+		  @Test
+		  public void login() throws InterruptedException {
+
+		        WebDriver driver = new ChromeDriver();
+		        Thread.sleep(2000);
+		        driver.get("https://vinothqaacademy.com/demo-site/");
+		        Thread.sleep(2000);
+
+		       
+		        driver.findElement(By.name("vfb-5")).sendKeys("John");
+		        Thread.sleep(2000);
+		        driver.findElement(By.name("vfb-7")).sendKeys("Doe");
+		        Thread.sleep(2000);
+		     
+		        driver.findElement(By.name("vfb-31")).click();
+		        Thread.sleep(2000);
+		        
+		        driver.findElement(By.id("vfb-20-0")).click();
+
+		       
+		        //Select courseDropdown = new Select(driver.findElement(By.id("item-vfb-20")));
+		        //courseDropdown.selectByVisibleText("Selenium WebDriver");
+		        //Thread.sleep(2000);
+
+		       
+		        driver.findElement(By.name("vfb-13[address]")).sendKeys("123 Main St");
+		        Thread.sleep(2000);
+		        driver.findElement(By.id("vfb-13-address-2")).sendKeys("Chennai");
+		        Thread.sleep(2000);
+		        driver.findElement(By.id("vfb-13-city")).sendKeys("Chennai");
+		        Thread.sleep(2000);
+		        driver.findElement(By.id("vfb-13-zip")).sendKeys("Tamil Nadu");
+		        Thread.sleep(2000);
+		       
+		        
+		        Select countryDropdown = new Select(driver.findElement(By.id("select2-vfb-13-country-container")));
+		        countryDropdown.selectByVisibleText("India");
+		        Thread.sleep(2000);
+
+		        
+		        driver.findElement(By.name("vfb-14")).sendKeys("john.doe@email.com");
+		        Thread.sleep(2000);
+		       
+		        driver.findElement(By.name("vfb-18")).sendKeys("08/28/25");
+		        Thread.sleep(2000);
+		       
+		        Select hourDropdown = new Select(driver.findElement(By.id("select2-vfb-16-hour-container")));
+		        hourDropdown.selectByVisibleText("10");
+		        Thread.sleep(2000);
+		        Select minuteDropdown = new Select(driver.findElement(By.id("select2-vfb-16-min-container")));
+		        minuteDropdown.selectByVisibleText("30");
+		        Thread.sleep(2000);
+		       
+		        driver.findElement(By.name("mobile_number")).sendKeys("9876543210");
+		        Thread.sleep(2000);
+		    
+		        driver.findElement(By.name("query")).sendKeys("Interested in Selenium training.");
+		        Thread.sleep(2000);
+		       
+		        driver.findElement(By.name("verification")).sendKeys("33"); // Change to actual verification displayed
+		        Thread.sleep(2000);
+		     
+		        driver.findElement(By.xpath("//input[@type='submit']")).click();
+		        Thread.sleep(2000);
+		
+		        driver.quit();
+				
+				
+
+			
+		  }
+		  
+		}
+
+	}
+
+

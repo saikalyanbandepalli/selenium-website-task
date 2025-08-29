@@ -1,0 +1,74 @@
+package selenium;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class test {
+
+		public class AutomationWebPage {
+		  
+		  public void login() throws InterruptedException {
+
+		        WebDriver driver = new ChromeDriver();
+		        driver.get("https://vinothqaacademy.com/demo-site/");
+
+		        // Fill First Name and Last Name
+		        driver.findElement(By.name("first_name")).sendKeys("John");
+		        driver.findElement(By.name("last_name")).sendKeys("Doe");
+
+		        // Select Gender (assuming the male radio button has id 'gender-male')
+		        driver.findElement(By.id("gender-male")).click();
+
+		        // Select Course Interested dropdown
+		        Select courseDropdown = new Select(driver.findElement(By.name("course")));
+		        courseDropdown.selectByVisibleText("Selenium WebDriver");
+
+		        // Fill Address details
+		        driver.findElement(By.name("street_address")).sendKeys("123 Main St");
+		        driver.findElement(By.name("city")).sendKeys("Chennai");
+		        driver.findElement(By.name("state")).sendKeys("Tamil Nadu");
+		        driver.findElement(By.name("postal_code")).sendKeys("600001");
+
+		        Select countryDropdown = new Select(driver.findElement(By.name("country")));
+		        countryDropdown.selectByVisibleText("India");
+
+		        // Fill Email
+		        driver.findElement(By.name("email")).sendKeys("john.doe@email.com");
+
+		        // Fill Date of Demo
+		        driver.findElement(By.name("date_of_demo")).sendKeys("08/28/25");
+
+		        // Select Convenient Time Hour and Minute
+		        Select hourDropdown = new Select(driver.findElement(By.name("hour")));
+		        hourDropdown.selectByVisibleText("10");
+
+		        Select minuteDropdown = new Select(driver.findElement(By.name("minute")));
+		        minuteDropdown.selectByVisibleText("30");
+
+		        // Fill Mobile Number
+		        driver.findElement(By.name("mobile_number")).sendKeys("9876543210");
+
+		        // Enter Query
+		        driver.findElement(By.name("query")).sendKeys("Interested in Selenium training.");
+
+		        // Enter Verification code
+		        driver.findElement(By.name("verification")).sendKeys("33"); // Change to actual verification displayed
+
+		        // Submit the form (Assuming button type is submit)
+		        driver.findElement(By.xpath("//input[@type='submit']")).click();
+
+		        // Close the browser
+		        driver.quit();
+				
+				
+
+			
+		  }
+		  
+		}
+
+	}
+
+

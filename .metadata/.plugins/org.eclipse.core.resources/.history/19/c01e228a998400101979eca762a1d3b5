@@ -1,0 +1,74 @@
+package selenium;
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+import org.testng.annotations.Test;
+
+public class test {
+
+		@Test
+		public class AutomationWebPage {
+		  public void login() throws InterruptedException {
+
+		        WebDriver driver = new ChromeDriver();
+		        Thread.sleep(1000);
+		        driver.get("https://vinothqaacademy.com/demo-site/");
+		        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
+
+		       
+		        WebElement first = driver.findElement(By.name("vfb-5"));
+		        first.sendKeys("John");
+		        
+		        WebElement last = driver.findElement(By.name("vfb-7"));
+		        last.sendKeys("Doe");
+		        
+		     
+		        WebElement elementByName = driver.findElement(By.name("vfb-31"));
+		        elementByName.click();
+		        WebElement elementById = driver.findElement(By.id("vfb-20-0"));
+		        elementById.click();
+
+		       
+		        WebElement comboBox = driver.findElement(By.xpath("//span[@role='combobox']"));
+		        comboBox.click();
+		        WebElement searchInput = driver.findElement(By.xpath("//input[@type='search']"));
+		        searchInput.sendKeys("Egypt");
+		        WebElement option = driver.findElement(By.xpath("//li[@role='option']"));
+		        option.click();
+		        
+		        
+		        WebElement address1 = driver.findElement(By.id("vfb-13-address"));
+		        address1.sendKeys("changepond");
+		        WebElement address2 = driver.findElement(By.name("vfb-13[address-2]"));
+		        address2.sendKeys("sipcot");
+		        WebElement zip = driver.findElement(By.id("vfb-13-zip"));
+		        zip.sendKeys("Tamil Nadu");
+		        WebElement email = driver.findElement(By.name("vfb-14"));
+		        email.sendKeys("john.doe@email.com");
+		 
+		        driver.findElement(By.name("vfb-19")).sendKeys("9876543210");
+		       
+		        driver.findElement(By.name("vfb-23")).sendKeys("Interested in Selenium training.");
+		        
+		        driver.findElement(By.name("vfb-3")).sendKeys("33"); // Change to actual verification displayed
+		       
+		     Thread.sleep(4000);
+		        driver.findElement(By.xpath("//*[@id='vfb-4']")).click();
+		        
+		
+		       
+				
+				
+
+			
+		  }
+		  
+		}
+
+	}
+
+

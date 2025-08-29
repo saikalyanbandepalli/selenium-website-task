@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-29T12:29:42 IST" name="Default suite" finished-at="2025-08-29T12:29:58 IST" duration-ms="15984">
+    <groups>
+    </groups>
+    <test started-at="2025-08-29T12:29:42 IST" name="Default test" finished-at="2025-08-29T12:29:58 IST" duration-ms="15984">
+      <class name="selenium.AutomationWebPage">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:selenium.AutomationWebPage@54d9d12d]" started-at="2025-08-29T12:29:42 IST" name="setUp" finished-at="2025-08-29T12:29:53 IST" duration-ms="11449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="fillPersonalInfo()[pri:1, instance:selenium.AutomationWebPage@54d9d12d]" started-at="2025-08-29T12:29:53 IST" name="fillPersonalInfo" finished-at="2025-08-29T12:29:54 IST" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillPersonalInfo -->
+        <test-method signature="selectCountry()[pri:2, instance:selenium.AutomationWebPage@54d9d12d]" started-at="2025-08-29T12:29:54 IST" name="selectCountry" finished-at="2025-08-29T12:29:54 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectCountry -->
+        <test-method signature="fillAddressDetails()[pri:3, instance:selenium.AutomationWebPage@54d9d12d]" started-at="2025-08-29T12:29:54 IST" name="fillAddressDetails" finished-at="2025-08-29T12:29:54 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillAddressDetails -->
+        <test-method signature="fillContactInfo()[pri:4, instance:selenium.AutomationWebPage@54d9d12d]" started-at="2025-08-29T12:29:54 IST" name="fillContactInfo" finished-at="2025-08-29T12:29:54 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillContactInfo -->
+        <test-method signature="fillCommentsAndVerification()[pri:5, instance:selenium.AutomationWebPage@54d9d12d]" started-at="2025-08-29T12:29:54 IST" name="fillCommentsAndVerification" finished-at="2025-08-29T12:29:54 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillCommentsAndVerification -->
+        <test-method signature="submitForm()[pri:6, instance:selenium.AutomationWebPage@54d9d12d]" started-at="2025-08-29T12:29:54 IST" name="submitForm" finished-at="2025-08-29T12:29:58 IST" duration-ms="3422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitForm -->
+      </class> <!-- selenium.AutomationWebPage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
